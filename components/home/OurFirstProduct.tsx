@@ -126,10 +126,6 @@ export default function OurFirstProduct() {
               <dd>{t('home.product.harvestedByValue')}</dd>
             </div>
             <div className="ofp-detail-row">
-              <dt>{t('home.product.partner')}</dt>
-              <dd>{t('home.product.partnerValue')}</dd>
-            </div>
-            <div className="ofp-detail-row">
               <dt>{t('home.product.origin')}</dt>
               <dd>{t('home.product.originValue')}</dd>
             </div>
